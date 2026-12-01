@@ -23,9 +23,9 @@ SCIENCE_FAIR_INFO = "📍 BRC કક્ષાનો વિજ્ઞાન-ગણ
 PROJECT_TEAM = "👨‍💻 ડેવલપર્સ: ધોરણ-7 (ટીમ હાઇડ્રોગાર્ડ) 1- Sabar Aanshi Manojbhai 2. Sain Riddhi Bhanwarlal"
 
 TWILIO_ACCOUNT_SID = "ACbd26ed8cea1deb81dad72462b59d4762"
-TWILIO_AUTH_TOKEN = "4c78a044b8b390f76b6340dcdf2c4a88"
-TWILIO_PHONE_NUMBER = "+17372212163"      # તમારો Twilio SMS નંબર
-YOUR_PERSONAL_NUMBER = "+919879472657"    # તમારો મોબાઈલ નંબર
+TWILIO_AUTH_TOKEN = "377409304ec17dd6ddd4ea2e2ae4b608"
+TWILIO_PHONE_NUMBER = "+17372212163"      
+YOUR_PERSONAL_NUMBER = "+919879472657"    
 
 # =========================================================
 # 3. બઝર/સાયરન સાઉન્ડ (WAV) બનાવવાનું ફંક્શન
