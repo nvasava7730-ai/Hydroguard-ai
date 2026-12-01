@@ -1,5 +1,5 @@
 streamlit
-numpy
 matplotlib
-folium
-twilio
+pandas
+numpy
+
